@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /
 
-Sitemap: https://www.machinerymovers.info/sitemap.xml
+Sitemap: https://www.machinerymovers.in/sitemap.xml

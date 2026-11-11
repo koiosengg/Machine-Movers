@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const BASE_URL = "https://www.machinerymovers.info";
+const BASE_URL = "https://www.machinerymovers.in";
 
 function SEO({ title, description }) {
   const { pathname } = useLocation();

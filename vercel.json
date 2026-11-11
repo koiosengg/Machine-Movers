@@ -25,10 +25,32 @@
       "has": [
         {
           "type": "host",
+          "value": "machinerymovers.in"
+        }
+      ],
+      "destination": "https://www.machinerymovers.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
           "value": "machinerymovers.info"
         }
       ],
-      "destination": "https://www.machinerymovers.info/:path*",
+      "destination": "https://www.machinerymovers.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.machinerymovers.info"
+        }
+      ],
+      "destination": "https://www.machinerymovers.in/:path*",
       "permanent": true
     }
   ],
