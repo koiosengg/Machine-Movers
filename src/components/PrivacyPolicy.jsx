@@ -94,8 +94,8 @@ function PrivacyPolicy() {
           <ul>
             <li>
               <strong>Email:</strong>{" "}
-              <a href="mailto:chinnappa@machinerymovers.co.in">
-                chinnappa@machinerymovers.co.in
+              <a href={`mailto:${"chinnappa" + "@" + "machinerymovers.co.in"}`}>
+                {"chinnappa" + "@" + "machinerymovers.co.in"}
               </a>
             </li>
             <li>

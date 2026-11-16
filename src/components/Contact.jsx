@@ -126,8 +126,8 @@ function Contact() {
               <h3>Mail us</h3>
               <p>We are here to help</p>
             </div>
-            <a href="mailto:chinnappa@machinerymovers.co.in">
-              chinnappa@machinerymovers.co.in
+            <a href={`mailto:${"chinnappa" + "@" + "machinerymovers.co.in"}`}>
+              {"chinnappa" + "@" + "machinerymovers.co.in"}
             </a>
           </article>
           <article className="contact-banner-set">

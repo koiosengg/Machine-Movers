@@ -175,8 +175,8 @@ function Footer() {
                 </article>
                 <article>
                   <label>Reach out to us</label>
-                  <a href="mailto:chinnappa@machinerymovers.co.in">
-                    chinnappa@machinerymovers.co.in
+                  <a href={`mailto:${"chinnappa" + "@" + "machinerymovers.co.in"}`}>
+                    {"chinnappa" + "@" + "machinerymovers.co.in"}
                   </a>
                 </article>
               </nav>
