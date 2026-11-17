@@ -21,8 +21,8 @@ function HeavyMachineLiftingAndShifting() {
   return (
     <>
       <SEO
-        title="Heavy Machinery Relocation Services India | Machinery Movers"
-        description="Expert heavy machinery relocation for factories and plants across India. Rigging, loading, and reinstallation handled end-to-end. Request a quote today."
+        title="Heavy Equipment Moving Services & Industrial Movers"
+        description="Choose a reliable heavy equipment moving company for machinery relocation. Our heavy equipment movers handle industrial equipment safely and efficiently."
       />
       <HeavyMachineLiftingAndShiftingStructuredData />
       <Banner />

@@ -21,8 +21,8 @@ function MachineryDismantling() {
   return (
     <>
       <SEO
-        title="Machinery Dismantling & Decommissioning | Machinery Movers"
-        description="Safe machinery dismantling, decommissioning, and match-marking services. We prepare heavy industrial machinery for secure transport and relocation."
+        title="Machinery Dismantling Services in Bangalore | Experts"
+        description="Need industrial machinery dismantling in Bangalore? We provide careful equipment dismantling, handling and relocation support for industrial operations."
       />
       <MachineryDismantlingStructuredData />
       <Banner />

@@ -18,8 +18,8 @@ function Home() {
   return (
     <>
       <SEO
-        title="Heavy Machinery & Plant Movers in India | Machinery Movers"
-        description="Safe, insured heavy machinery and plant relocation across India. CNC moves, rigging, and factory shifting with zero-downtime planning. Get a free quote."
+        title="Machinery Movers | Machinery Moving Company in India"
+        description="Looking for reliable machinery movers? We provide professional machinery moving services and complete industrial equipment relocation solutions across India."
       />
       <HomePageStructuredData />
       <Banner />

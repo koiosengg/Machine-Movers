@@ -21,8 +21,8 @@ function MachineryLoadingAndUnloading() {
   return (
     <>
       <SEO
-        title="Machinery Loading & Unloading Services | Machinery Movers"
-        description="Safe and efficient machinery loading and unloading services. Specialized rigging, crane handling, and secure container stuffing across India."
+        title="Machinery Loading & Unloading Services | India"
+        description="Get safe machinery loading and unloading services with professional handling for industrial equipment. We also support machine transport and relocation needs."
       />
       <MachineryLoadingAndUnloadingStructuredData />
       <Banner />

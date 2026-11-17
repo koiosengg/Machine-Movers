@@ -16,8 +16,8 @@ function About() {
   return (
     <>
       <SEO
-        title="About Machinery Movers | Industrial Relocation Experts"
-        description="Learn about Machinery Movers' experience, licenses, insurance, and track record relocating heavy industrial machinery and plants safely across India."
+        title="Machinery Shifting Services in Bangalore | Heavy Movers"
+        description="Need machinery shifting services in Bangalore? We provide heavy machine lifting, industrial machinery shifting and dependable equipment moving support."
       />
       <AboutPageStructuredData />
       <Hero />

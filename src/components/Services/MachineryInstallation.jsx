@@ -21,8 +21,8 @@ function MachineryInstallation() {
   return (
     <>
       <SEO
-        title="Industrial Machinery Installation Services | Machinery Movers"
-        description="Expert industrial machinery installation, leveling, alignment, and commissioning. End-to-end relocation and setup for factory machinery in India."
+        title="Machinery Installation Services in India | Expert Team"
+        description="Get expert machinery installation for industrial equipment, including safe positioning, setup and machine relocation support across India."
       />
       <MachineryInstallationStructuredData />
       <Banner />
