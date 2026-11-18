@@ -27,7 +27,7 @@ export const organizationSchema = {
     "@type": "ContactPoint",
     "telephone": "+91-9980335552",
     "contactType": "Customer Service",
-    "email": "chinnappa@machinerymovers.co.in",
+    "email": "chinnappa@machinerymovers.in",
     "availableLanguage": ["English", "Hindi", "Kannada"]
   },
   "areaServed": [
@@ -46,7 +46,7 @@ export const localBusinessSchema = {
   "description": "South India’s premier partner for heavy machinery relocation, crane coordination, and rigging operations.",
   "url": BASE_URL,
   "telephone": "+91-9980335552",
-  "email": "chinnappa@machinerymovers.co.in",
+  "email": "chinnappa@machinerymovers.in",
   "image": `${BASE_URL}/Logo.png`,
   "address": {
     "@type": "PostalAddress",
@@ -240,7 +240,7 @@ export const contactPageSchema = {
     "@type": "Organization",
     "name": COMPANY_NAME,
     "telephone": "+91-9980335552",
-    "email": "chinnappa@machinerymovers.co.in",
+    "email": "chinnappa@machinerymovers.in",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "#2102 & 2103, BCCHS Layout, Vajarahalli, Opp Sharma Transport Metro Pillar Number 249, Kanakapura Main Road",

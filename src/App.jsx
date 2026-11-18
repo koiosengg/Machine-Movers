@@ -17,6 +17,9 @@ const MachineryDismantling = lazy(() => import("./components/Services/MachineryD
 const NotFound = lazy(() => import("./components/NotFound"));
 const PrivacyPolicy = lazy(() => import("./components/PrivacyPolicy"));
 const ThankYou = lazy(() => import("./components/ThankYou"));
+const Blogs = lazy(() => import("./components/Blogs"));
+const Blog1 = lazy(() => import("./components/Blog/Blog1"));
+const Blog2 = lazy(() => import("./components/Blog/Blog2"));
 
 function AppContent() {
   const location = useLocation();
@@ -67,6 +70,22 @@ function AppContent() {
             <Route path="thank-you" element={<ThankYou />} />
             <Route path="thanku" element={<ThankYou />} />
             <Route path="privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="blog" element={<Blogs />} />
+            <Route path="blogs" element={<Blogs />} />
+            <Route
+              path="blog/how-to-choose-heavy-equipment-moving-company"
+              element={<Blog1 />}
+            />
+            <Route
+              path="blog/how-to-choose-a-heavy-equipment-moving-company"
+              element={<Blog1 />}
+            />
+            <Route path="blog/1" element={<Blog1 />} />
+            <Route
+              path="blog/industrial-machinery-shifting-in-bangalore"
+              element={<Blog2 />}
+            />
+            <Route path="blog/2" element={<Blog2 />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>

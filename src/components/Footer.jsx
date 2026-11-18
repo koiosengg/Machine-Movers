@@ -130,6 +130,7 @@ function Footer() {
                 <Link to="/">Home</Link>
                 <Link to="/about">About</Link>
                 <Link to="/projects">Our Projects</Link>
+                <Link to="/blog">Blog</Link>
                 <Link to="/contact">Contact</Link>
               </nav>
             </div>
@@ -175,8 +176,10 @@ function Footer() {
                 </article>
                 <article>
                   <label>Reach out to us</label>
-                  <a href={`mailto:${"chinnappa" + "@" + "machinerymovers.co.in"}`}>
-                    {"chinnappa" + "@" + "machinerymovers.co.in"}
+                  <a
+                    href={`mailto:${"chinnappa" + "@" + "machinerymovers.in"}`}
+                  >
+                    {"chinnappa" + "@" + "machinerymovers.in"}
                   </a>
                 </article>
               </nav>

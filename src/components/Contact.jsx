@@ -10,14 +10,14 @@ function Contact() {
     name: "",
     email: "",
     subject: "",
-    message: ""
+    message: "",
   });
   const [status, setStatus] = useState("IDLE"); // "IDLE" | "PENDING" | "SUCCESS" | "ERROR"
 
   const handleChange = (e) => {
     setFormData({
       ...formData,
-      [e.target.name]: e.target.value
+      [e.target.name]: e.target.value,
     });
   };
 
@@ -39,7 +39,7 @@ function Contact() {
           name: "",
           email: "",
           subject: "",
-          message: ""
+          message: "",
         });
         navigate("/thank-you");
       } else {
@@ -103,9 +103,7 @@ function Contact() {
               <h3>Call us</h3>
               <p>24 / 7 call support</p>
             </div>
-            <a href="tel:+919980335552">
-              +91 99803 35552
-            </a>
+            <a href="tel:+919980335552">+91 99803 35552</a>
           </article>
           <article className="contact-banner-set">
             <div className="contact-banner-set-icon">
@@ -126,8 +124,8 @@ function Contact() {
               <h3>Mail us</h3>
               <p>We are here to help</p>
             </div>
-            <a href={`mailto:${"chinnappa" + "@" + "machinerymovers.co.in"}`}>
-              {"chinnappa" + "@" + "machinerymovers.co.in"}
+            <a href={`mailto:${"chinnappa" + "@" + "machinerymovers.in"}`}>
+              {"chinnappa" + "@" + "machinerymovers.in"}
             </a>
           </article>
           <article className="contact-banner-set">
@@ -162,7 +160,11 @@ function Contact() {
               <h3>Visit us</h3>
               <p>Visit Our Office</p>
             </div>
-            <a href="https://maps.app.goo.gl/AaCstpZ9QsBP5WXX6" target="_blank" rel="noopener noreferrer">
+            <a
+              href="https://maps.app.goo.gl/AaCstpZ9QsBP5WXX6"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               #2102 & 2103,BCCHS Layout , Vajarahalli, Opp Sharma Transport
               Metro Pillar Number 249, Knakapura Main Road, Bengaluru - 560109
             </a>
@@ -171,25 +173,37 @@ function Contact() {
       </section>
       <section className="contact-form-container">
         {status === "SUCCESS" ? (
-          <div style={{
-            display: "flex",
-            alignItems: "center",
-            gap: "10px",
-            background: "rgba(253, 190, 51, 0.1)",
-            border: "1px solid #fdbe33",
-            padding: "16px 24px",
-            color: "#fdbe33",
-            fontFamily: "Plus Jakarta Sans, sans-serif",
-            fontWeight: "600",
-            fontSize: "1.1rem",
-            width: "100%",
-            maxWidth: "600px",
-            margin: "0 auto 40px auto"
-          }}>
-            <svg width="24" height="24" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M10 0C4.48 0 0 4.48 0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0ZM8 15L3 10L4.41 8.59L8 12.17L15.59 4.58L17 6L8 15Z" fill="#fdbe33"/>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: "10px",
+              background: "rgba(253, 190, 51, 0.1)",
+              border: "1px solid #fdbe33",
+              padding: "16px 24px",
+              color: "#fdbe33",
+              fontFamily: "Plus Jakarta Sans, sans-serif",
+              fontWeight: "600",
+              fontSize: "1.1rem",
+              width: "100%",
+              maxWidth: "600px",
+              margin: "0 auto 40px auto",
+            }}
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 20 20"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M10 0C4.48 0 0 4.48 0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0ZM8 15L3 10L4.41 8.59L8 12.17L15.59 4.58L17 6L8 15Z"
+                fill="#fdbe33"
+              />
             </svg>
-            Thank you! Your message has been sent successfully. We will get back to you shortly.
+            Thank you! Your message has been sent successfully. We will get back
+            to you shortly.
           </div>
         ) : (
           <form
@@ -269,7 +283,14 @@ function Contact() {
               <p>{status === "PENDING" ? "Sending..." : "Send Message"}</p>
             </button>
             {status === "ERROR" && (
-              <p style={{ color: "#ff4d4d", fontSize: "0.95rem", marginTop: "12px", fontFamily: "Plus Jakarta Sans, sans-serif" }}>
+              <p
+                style={{
+                  color: "#ff4d4d",
+                  fontSize: "0.95rem",
+                  marginTop: "12px",
+                  fontFamily: "Plus Jakarta Sans, sans-serif",
+                }}
+              >
                 Failed to send message. Please try again.
               </p>
             )}

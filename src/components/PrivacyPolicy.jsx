@@ -10,7 +10,9 @@ function PrivacyPolicy() {
         title="Privacy Policy | Machinery Movers"
         description="Learn how Machinery Movers collects, uses, and protects your personal information when you visit our website or submit an enquiry."
       />
-      <JsonLdScript data={getBreadcrumbSchema("Privacy Policy", "/privacy-policy")} />
+      <JsonLdScript
+        data={getBreadcrumbSchema("Privacy Policy", "/privacy-policy")}
+      />
       <section className="template legal-page">
         <header className="template-heading">
           <h1>Privacy Policy</h1>
@@ -18,37 +20,57 @@ function PrivacyPolicy() {
         </header>
         <div className="legal-content">
           <p>
-            Machinery Movers (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) operates
-            the website{" "}
+            Machinery Movers (&quot;we,&quot; &quot;us,&quot; or
+            &quot;our&quot;) operates the website{" "}
             <a href="https://www.machinerymovers.in">www.machinerymovers.in</a>.
             This Privacy Policy explains how we collect, use, and safeguard
             information when you visit our website or contact us.
           </p>
 
           <h2>Information We Collect</h2>
-          <p>We may collect the following information when you use our website:</p>
+          <p>
+            We may collect the following information when you use our website:
+          </p>
           <ul>
-            <li>Name, email address, phone number, and message content submitted through our contact forms</li>
-            <li>Technical data such as browser type, device type, IP address, and pages visited</li>
-            <li>Cookie and analytics data collected through Google Tag Manager and related tools</li>
+            <li>
+              Name, email address, phone number, and message content submitted
+              through our contact forms
+            </li>
+            <li>
+              Technical data such as browser type, device type, IP address, and
+              pages visited
+            </li>
+            <li>
+              Cookie and analytics data collected through Google Tag Manager and
+              related tools
+            </li>
           </ul>
 
           <h2>How We Use Your Information</h2>
           <p>We use the information we collect to:</p>
           <ul>
             <li>Respond to enquiries and provide quotes for our services</li>
-            <li>Improve our website, user experience, and marketing performance</li>
-            <li>Measure advertising effectiveness through tools such as Google Ads and Google Analytics</li>
+            <li>
+              Improve our website, user experience, and marketing performance
+            </li>
+            <li>
+              Measure advertising effectiveness through tools such as Google Ads
+              and Google Analytics
+            </li>
             <li>Maintain the security and proper functioning of our website</li>
           </ul>
 
           <h2>Third-Party Services</h2>
           <p>
-            We use trusted third-party services to operate our website, including:
+            We use trusted third-party services to operate our website,
+            including:
           </p>
           <ul>
             <li>Formspree for form submissions</li>
-            <li>Google Tag Manager, Google Analytics, and Google Ads for measurement and advertising</li>
+            <li>
+              Google Tag Manager, Google Analytics, and Google Ads for
+              measurement and advertising
+            </li>
             <li>Google Maps and YouTube for embedded content on our pages</li>
             <li>Vercel for website hosting</li>
           </ul>
@@ -60,8 +82,8 @@ function PrivacyPolicy() {
 
           <h2>Cookies and Tracking</h2>
           <p>
-            Our website uses cookies and similar technologies through Google
-            Tag Manager to understand site usage and measure advertising
+            Our website uses cookies and similar technologies through Google Tag
+            Manager to understand site usage and measure advertising
             performance. You can control cookies through your browser settings.
           </p>
 
@@ -94,8 +116,8 @@ function PrivacyPolicy() {
           <ul>
             <li>
               <strong>Email:</strong>{" "}
-              <a href={`mailto:${"chinnappa" + "@" + "machinerymovers.co.in"}`}>
-                {"chinnappa" + "@" + "machinerymovers.co.in"}
+              <a href={`mailto:${"chinnappa" + "@" + "machinerymovers.in"}`}>
+                {"chinnappa" + "@" + "machinerymovers.in"}
               </a>
             </li>
             <li>
