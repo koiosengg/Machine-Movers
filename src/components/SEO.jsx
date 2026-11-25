@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 
 const BASE_URL = "https://www.machinerymovers.in";
 
-function SEO({ title, description }) {
+function SEO({ title, description, keywords }) {
   const { pathname } = useLocation();
 
   useEffect(() => {
@@ -19,6 +19,18 @@ function SEO({ title, description }) {
       }
       metaDescription.setAttribute("content", description);
     }
+    if (keywords) {
+      let metaKeywords = document.querySelector('meta[name="keywords"]');
+      if (!metaKeywords) {
+        metaKeywords = document.createElement("meta");
+        metaKeywords.setAttribute("name", "keywords");
+        document.head.appendChild(metaKeywords);
+      }
+      metaKeywords.setAttribute(
+        "content",
+        Array.isArray(keywords) ? keywords.join(", ") : keywords
+      );
+    }
 
     const canonicalHref =
       pathname === "/" ? `${BASE_URL}/` : `${BASE_URL}${pathname}`;
@@ -29,7 +41,7 @@ function SEO({ title, description }) {
       document.head.appendChild(canonical);
     }
     canonical.setAttribute("href", canonicalHref);
-  }, [title, description, pathname]);
+  }, [title, description, keywords, pathname]);
 
   return null;
 }

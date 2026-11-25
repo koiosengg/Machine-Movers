@@ -11,7 +11,7 @@ const blogPosts = [
     title: "How to Choose the Right Heavy Equipment Moving Company",
     description:
       "Learn how to choose a reliable heavy equipment moving company, prepare industrial machinery, compare moving services, and plan a safe equipment relocation.",
-    readTime: "6 MIN READ",
+    readTime: "3 MIN READ",
   },
   {
     slug: "/blog/industrial-machinery-shifting-in-bangalore",
@@ -20,16 +20,19 @@ const blogPosts = [
     title: "Industrial Machinery Shifting in Bangalore: A Complete Guide",
     description:
       "Learn about industrial machinery shifting in Bangalore, including dismantling, heavy machine lifting, loading, unloading, transportation, and installation.",
-    readTime: "7 MIN READ",
+    readTime: "3 MIN READ",
   },
 ];
 
-function OurBlogs() {
+function OurBlogs({
+  heading = "Our Blogs",
+  description = "Transparent insights into our company and business.",
+}) {
   return (
     <section className="template our-blogs-section">
       <div className="template-heading">
-        <h2>Our Blogs</h2>
-        <p>Transparent insights into our company and business.</p>
+        <h2>{heading}</h2>
+        <p>{description}</p>
       </div>
       <div className="our-blogs-grid">
         {blogPosts.map((post) => (

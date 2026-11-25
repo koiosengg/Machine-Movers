@@ -26,9 +26,6 @@ function Navbar() {
       </Link>
 
       <nav className="nav-links desktop">
-        <Link className="navbar-link" to="/">
-          Home
-        </Link>
         <Link className="navbar-link" to="/about">
           About
         </Link>
@@ -66,6 +63,9 @@ function Navbar() {
         </div>
         <Link className="navbar-link" to="/projects">
           Our Projects
+        </Link>
+        <Link className="navbar-link" to="/blog">
+          Blog
         </Link>
       </nav>
 
@@ -124,11 +124,11 @@ function Navbar() {
         }`}
       >
         <nav className="nav-links">
-          <Link className="navbar-link" to="/" onClick={handleLinkClick}>
-            Home
-          </Link>
           <Link className="navbar-link" to="/about" onClick={handleLinkClick}>
             About
+          </Link>
+          <Link className="navbar-link" to="/blog" onClick={handleLinkClick}>
+            Blog
           </Link>
           <div className="navbar-link-container">
             <div className="navbar-link-text">

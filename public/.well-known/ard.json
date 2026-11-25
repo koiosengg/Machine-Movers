@@ -1,0 +1,124 @@
+{
+  "specVersion": "0.91",
+  "entries": [
+    {
+      "identifier": "urn:air:machinerymovers.in:service:heavy-machine-lifting-and-shifting",
+      "displayName": "Heavy Machine Lifting & Shifting",
+      "type": "text/html",
+      "url": "https://www.machinerymovers.in/services/heavy-machine-lifting-and-shifting",
+      "description": "Heavy machinery lifting, rigging, and shifting services for factories and industrial plants across India, including crane coordination and precision positioning.",
+      "capabilities": [
+        "HeavyMachineLifting",
+        "IndustrialRigging",
+        "MachineShifting"
+      ],
+      "tags": [
+        "heavy machinery movers",
+        "machine lifting",
+        "industrial rigging",
+        "machinery relocation",
+        "India"
+      ],
+      "representativeQueries": [
+        "heavy machinery movers for a factory relocation in Bangalore",
+        "industrial rigging and lifting service for a CNC machine",
+        "how much does heavy machine shifting cost in India"
+      ]
+    },
+    {
+      "identifier": "urn:air:machinerymovers.in:service:machinery-loading-and-unloading",
+      "displayName": "Machinery Loading & Unloading",
+      "type": "text/html",
+      "url": "https://www.machinerymovers.in/services/machinery-loading-and-unloading",
+      "description": "Safe loading and unloading of industrial machinery, including container stuffing and de-stuffing, trailer handling, and load securing for machinery transport.",
+      "capabilities": [
+        "MachineryLoading",
+        "MachineryUnloading",
+        "ContainerStuffing"
+      ],
+      "tags": [
+        "machinery loading",
+        "machinery unloading",
+        "container stuffing",
+        "heavy equipment transport",
+        "India"
+      ],
+      "representativeQueries": [
+        "machinery loading and unloading company near me",
+        "container stuffing service for industrial equipment",
+        "who can unload a heavy machine from a trailer safely"
+      ]
+    },
+    {
+      "identifier": "urn:air:machinerymovers.in:service:machinery-installation",
+      "displayName": "Machinery Installation",
+      "type": "text/html",
+      "url": "https://www.machinerymovers.in/services/machinery-installation",
+      "description": "Turnkey industrial machinery installation with precision positioning, leveling, alignment, and commissioning support at the new facility.",
+      "capabilities": [
+        "MachineryInstallation",
+        "MachineAlignment",
+        "CommissioningSupport"
+      ],
+      "tags": [
+        "machinery installation",
+        "machine alignment",
+        "industrial equipment installation",
+        "factory setup",
+        "India"
+      ],
+      "representativeQueries": [
+        "industrial machinery installation and alignment services",
+        "CNC machine installation after factory relocation",
+        "turnkey machine installation company in Bangalore"
+      ]
+    },
+    {
+      "identifier": "urn:air:machinerymovers.in:service:machinery-dismantling",
+      "displayName": "Machinery Dismantling",
+      "type": "text/html",
+      "url": "https://www.machinerymovers.in/services/machinery-dismantling",
+      "description": "Industrial machinery dismantling and decommissioning with match-marking, safe component removal, and packing for relocation.",
+      "capabilities": [
+        "MachineryDismantling",
+        "MachineDecommissioning",
+        "MatchMarking"
+      ],
+      "tags": [
+        "machinery dismantling",
+        "machine decommissioning",
+        "industrial plant relocation",
+        "factory shifting",
+        "India"
+      ],
+      "representativeQueries": [
+        "machinery dismantling service for a factory move",
+        "how to safely decommission and pack industrial equipment",
+        "industrial machinery dismantling company in Bangalore"
+      ]
+    },
+    {
+      "identifier": "urn:air:machinerymovers.in:contact",
+      "displayName": "Machinery Movers Contact & Quote Request",
+      "type": "text/html",
+      "url": "https://www.machinerymovers.in/contact",
+      "description": "Contact Machinery Movers to request a site inspection and quotation for industrial machinery shifting, installation, dismantling, loading, or unloading anywhere in India.",
+      "capabilities": [
+        "QuoteRequest",
+        "SiteInspection"
+      ],
+      "tags": [
+        "machinery movers contact",
+        "machinery relocation quote",
+        "industrial equipment moving company",
+        "Bangalore",
+        "India"
+      ],
+      "representativeQueries": [
+        "get a quote for industrial machinery shifting in Bangalore",
+        "machinery movers phone number and office address",
+        "book a site inspection for a factory relocation"
+      ]
+    }
+  ]
+}
