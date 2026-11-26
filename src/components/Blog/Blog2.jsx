@@ -7,7 +7,7 @@ import Hero from "../About/Hero";
 import Yellow from "../Home/Yellow";
 import Ready from "../Home/Ready";
 import OurBlogs from "./OurBlogs";
-import BlogInnerBanner from "../../assets/Blog/Blog Inner Banner.jpg";
+import BlogInnerBanner from "../../assets/Blog/Blog2.jpeg";
 import FAQ from "../Home/FAQ";
 
 const blogKeywords = [

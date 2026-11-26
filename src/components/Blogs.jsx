@@ -9,7 +9,7 @@ import Clients from "./About/Clients";
 import FAQ from "./Home/FAQ";
 import Reach from "./Home/Reach";
 import Ready from "./Home/Ready";
-import BlogBanner from "../assets/Blog/Blog Banner.webp";
+import BlogBanner from "../assets/Blog/Blog Banner.jpeg";
 import OurBlogs from "./Blog/OurBlogs";
 
 function Blogs() {

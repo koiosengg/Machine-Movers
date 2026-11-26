@@ -1,7 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import BlogCard1 from "../../assets/Blog/Blog Card 1.webp";
-import BlogCard2 from "../../assets/Blog/Blog Card 2.webp";
+import BlogCard2 from "../../assets/Blog/Blog2.jpeg";
+import BlogInnerBanner from "../../assets/Blog/Blog Inner Banner.jpg";
 
 const blogPosts = [
   {
@@ -21,6 +22,15 @@ const blogPosts = [
     description:
       "Learn about industrial machinery shifting in Bangalore, including dismantling, heavy machine lifting, loading, unloading, transportation, and installation.",
     readTime: "3 MIN READ",
+  },
+  {
+    slug: "/blog/heavy-machinery-movers-in-bangalore",
+    image: BlogInnerBanner,
+    imageAlt: "Heavy machinery transport truck hauling equipment - Machinery Movers Bangalore",
+    title: "Best Heavy Machinery Movers in Bangalore for Industrial Relocation",
+    description:
+      "Looking for heavy machinery movers in Bangalore? Learn how to select reliable industrial machinery relocation services and why local experience matters.",
+    readTime: "4 MIN READ",
   },
 ];
 

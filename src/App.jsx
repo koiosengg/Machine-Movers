@@ -20,6 +20,7 @@ const ThankYou = lazy(() => import("./components/ThankYou"));
 const Blogs = lazy(() => import("./components/Blogs"));
 const Blog1 = lazy(() => import("./components/Blog/Blog1"));
 const Blog2 = lazy(() => import("./components/Blog/Blog2"));
+const Blog3 = lazy(() => import("./components/Blog/Blog3"));
 
 function AppContent() {
   const location = useLocation();
@@ -86,6 +87,11 @@ function AppContent() {
               element={<Blog2 />}
             />
             <Route path="blog/2" element={<Blog2 />} />
+            <Route
+              path="blog/heavy-machinery-movers-in-bangalore"
+              element={<Blog3 />}
+            />
+            <Route path="blog/3" element={<Blog3 />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>
