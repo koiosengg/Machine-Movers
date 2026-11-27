@@ -23,6 +23,7 @@ function MachineryDismantling() {
       <SEO
         title="Machinery Dismantling Services in Bangalore | Experts"
         description="Need industrial machinery dismantling in Bangalore? We provide careful equipment dismantling, handling and relocation support for industrial operations."
+        keywords="Machinery Dismantling, industrial machinery dismantling bangalore"
       />
       <MachineryDismantlingStructuredData />
       <Banner />

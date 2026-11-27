@@ -46,7 +46,7 @@ const articleSchema = {
   datePublished: "2026-11-25",
   dateModified: "2026-11-25",
   mainEntityOfPage:
-    "https://www.machinerymovers.in/blog/heavy-machinery-movers-in-bangalore",
+    "https://www.machinerymovers.in/blog/best-heavy-machinery-movers-bangalore",
 };
 
 const faqSchema = {
@@ -120,7 +120,7 @@ function Blog3() {
       <JsonLdScript
         data={getBreadcrumbSchema(
           "Best Heavy Machinery Movers in Bangalore for Industrial Relocation",
-          "/blog/heavy-machinery-movers-in-bangalore",
+          "/blog/best-heavy-machinery-movers-bangalore",
         )}
       />
       <JsonLdScript data={articleSchema} />

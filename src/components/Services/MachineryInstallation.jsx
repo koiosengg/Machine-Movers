@@ -21,8 +21,9 @@ function MachineryInstallation() {
   return (
     <>
       <SEO
-        title="Machinery Installation Services in India | Expert Team"
-        description="Get expert machinery installation for industrial equipment, including safe positioning, setup and machine relocation support across India."
+        title="Machinery Installation Services in Bengaluru | Expert Team"
+        description="Get expert machinery installation for industrial equipment, including safe positioning, setup and machine relocation support across Bengaluru."
+        keywords="Machinery Installation, machine relocation services in Bengaluru"
       />
       <MachineryInstallationStructuredData />
       <Banner />

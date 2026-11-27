@@ -24,7 +24,7 @@ const blogPosts = [
     readTime: "3 MIN READ",
   },
   {
-    slug: "/blog/heavy-machinery-movers-in-bangalore",
+    slug: "/blog/best-heavy-machinery-movers-bangalore",
     image: BlogInnerBanner,
     imageAlt:
       "Heavy machinery transport truck hauling equipment - Machinery Movers Bangalore",

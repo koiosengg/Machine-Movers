@@ -23,6 +23,7 @@ function HeavyMachineLiftingAndShifting() {
       <SEO
         title="Heavy Equipment Moving Services & Industrial Movers"
         description="Choose a reliable heavy equipment moving company for machinery relocation. Our heavy equipment movers handle industrial equipment safely and efficiently."
+        keywords="heavy equipment moving company, heavy equipment moving service, heavy equipment movers, heavy equipment movers near me, heavy machinery moving services, industrial equipment movers, industrial equipment moving companies, industrial equipment relocation, industrial machinery movers"
       />
       <HeavyMachineLiftingAndShiftingStructuredData />
       <Banner />

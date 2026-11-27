@@ -18,6 +18,7 @@ function About() {
       <SEO
         title="Machinery Shifting Services in Bangalore | Heavy Movers"
         description="Need machinery shifting services in Bangalore? We provide heavy machine lifting, industrial machinery shifting and dependable equipment moving support."
+        keywords="heavy machine lifting services in Bangalore, heavy machinery movers Bangalore, heavy machinery movers in Bangalore, industrial machinery shifting in Bangalore, machine movers near me, machine shifting services, machinery shifting services in bangalore"
       />
       <AboutPageStructuredData />
       <Hero />

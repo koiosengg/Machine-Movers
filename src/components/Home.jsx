@@ -18,8 +18,9 @@ function Home() {
   return (
     <>
       <SEO
-        title="Machinery Movers | Machinery Moving Company in India"
-        description="Looking for reliable machinery movers? We provide professional machinery moving services and complete industrial equipment relocation solutions across India."
+        title="Machinery Movers | Machinery Moving Company in Bengaluru"
+        description="Looking for reliable machinery movers? We provide professional machinery moving services and complete industrial equipment relocation solutions across Bengaluru."
+        keywords="machinery movers, machinery moving companies, machinery moving services, heavy machinery mover"
       />
       <HomePageStructuredData />
       <Banner />

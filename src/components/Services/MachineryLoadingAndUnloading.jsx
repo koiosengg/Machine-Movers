@@ -21,8 +21,9 @@ function MachineryLoadingAndUnloading() {
   return (
     <>
       <SEO
-        title="Machinery Loading & Unloading Services | India"
+        title="Machinery Loading & Unloading Services | Bengaluru"
         description="Get safe machinery loading and unloading services with professional handling for industrial equipment. We also support machine transport and relocation needs."
+        keywords="Machinery Loading & Unloading, machine transport services"
       />
       <MachineryLoadingAndUnloadingStructuredData />
       <Banner />

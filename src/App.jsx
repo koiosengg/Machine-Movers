@@ -10,10 +10,18 @@ import ScrollToHash from "./components/ScrollToHash";
 const About = lazy(() => import("./components/About"));
 const Projects = lazy(() => import("./components/Projects"));
 const Contact = lazy(() => import("./components/Contact"));
-const HeavyMachineLiftingAndShifting = lazy(() => import("./components/Services/HeavyMachineLiftingAndShifting"));
-const MachineryLoadingAndUnloading = lazy(() => import("./components/Services/MachineryLoadingAndUnloading"));
-const MachineryInstallation = lazy(() => import("./components/Services/MachineryInstallation"));
-const MachineryDismantling = lazy(() => import("./components/Services/MachineryDismantling"));
+const HeavyMachineLiftingAndShifting = lazy(
+  () => import("./components/Services/HeavyMachineLiftingAndShifting"),
+);
+const MachineryLoadingAndUnloading = lazy(
+  () => import("./components/Services/MachineryLoadingAndUnloading"),
+);
+const MachineryInstallation = lazy(
+  () => import("./components/Services/MachineryInstallation"),
+);
+const MachineryDismantling = lazy(
+  () => import("./components/Services/MachineryDismantling"),
+);
 const NotFound = lazy(() => import("./components/NotFound"));
 const PrivacyPolicy = lazy(() => import("./components/PrivacyPolicy"));
 const ThankYou = lazy(() => import("./components/ThankYou"));
@@ -25,27 +33,32 @@ const Blog3 = lazy(() => import("./components/Blog/Blog3"));
 function AppContent() {
   const location = useLocation();
   const normalizedPath = location.pathname.replace(/\/$/, "");
-  const hideHeaderFooter = normalizedPath === "/thank-you" || normalizedPath === "/thanku";
+  const hideHeaderFooter =
+    normalizedPath === "/thank-you" || normalizedPath === "/thanku";
 
   return (
     <>
       <ScrollToTop />
       <ScrollToHash />
       {!hideHeaderFooter && <Navbar />}
-      <Suspense fallback={
-        <div style={{
-          display: "flex",
-          justifyContent: "center",
-          alignItems: "center",
-          height: "50vh",
-          fontSize: "1.2rem",
-          fontWeight: "600",
-          color: "#030f27",
-          fontFamily: "Plus Jakarta Sans, sans-serif"
-        }}>
-          Loading...
-        </div>
-      }>
+      <Suspense
+        fallback={
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "center",
+              alignItems: "center",
+              height: "50vh",
+              fontSize: "1.2rem",
+              fontWeight: "600",
+              color: "#030f27",
+              fontFamily: "Plus Jakarta Sans, sans-serif",
+            }}
+          >
+            Loading...
+          </div>
+        }
+      >
         <Routes>
           <Route path="/">
             <Route index element={<Home />} />
@@ -88,7 +101,7 @@ function AppContent() {
             />
             <Route path="blog/2" element={<Blog2 />} />
             <Route
-              path="blog/heavy-machinery-movers-in-bangalore"
+              path="blog/best-heavy-machinery-movers-bangalore"
               element={<Blog3 />}
             />
             <Route path="blog/3" element={<Blog3 />} />
