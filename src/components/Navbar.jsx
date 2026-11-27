@@ -127,9 +127,7 @@ function Navbar() {
           <Link className="navbar-link" to="/about" onClick={handleLinkClick}>
             About
           </Link>
-          <Link className="navbar-link" to="/blog" onClick={handleLinkClick}>
-            Blog
-          </Link>
+
           <div className="navbar-link-container">
             <div className="navbar-link-text">
               <p> Services</p>
@@ -199,6 +197,9 @@ function Navbar() {
             onClick={handleLinkClick}
           >
             Our Projects
+          </Link>
+          <Link className="navbar-link" to="/blog" onClick={handleLinkClick}>
+            Blog
           </Link>
         </nav>
 

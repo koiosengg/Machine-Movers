@@ -7,7 +7,7 @@ import Hero from "../About/Hero";
 import Yellow from "../Home/Yellow";
 import Ready from "../Home/Ready";
 import OurBlogs from "./OurBlogs";
-import BlogInnerBanner from "../../assets/Blog/Blog2.jpeg";
+import BlogInnerBanner from "../../assets/Blog/Blog2.png";
 import FAQ from "../Home/FAQ";
 
 const blogKeywords = [
@@ -208,8 +208,8 @@ function Blog2() {
                 Industrial machinery dismantling Bangalore
               </Link>{" "}
               projects should be planned according to the machine’s design and
-              technical requirements. Proper labeling and documentation can also help
-              during reassembly at the new location.
+              technical requirements. Proper labeling and documentation can also
+              help during reassembly at the new location.
             </p>
           </div>
 

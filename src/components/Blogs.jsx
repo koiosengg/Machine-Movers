@@ -9,7 +9,7 @@ import Clients from "./About/Clients";
 import FAQ from "./Home/FAQ";
 import Reach from "./Home/Reach";
 import Ready from "./Home/Ready";
-import BlogBanner from "../assets/Blog/Blog Banner.jpeg";
+import BlogBanner from "../assets/Blog/Blog Banner.png";
 import OurBlogs from "./Blog/OurBlogs";
 
 function Blogs() {
@@ -34,7 +34,6 @@ function Blogs() {
       />
 
       <OurBlogs />
-
       <Move />
       <Clients />
       <Yellow />
