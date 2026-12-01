@@ -1,8 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import BlogCard1 from "../../assets/Blog/Blog Card 1.png";
+import BlogCard1 from "../../assets/Blog/Blog Card 1.jpg";
 import BlogCard2 from "../../assets/Blog/Blog2.jpeg";
-import BlogInnerBanner from "../../assets/Blog/Blog Inner Banner.jpg";
+import BlogCard3 from "../../assets/Blog/Blog Card 3.jpg";
 
 const blogPosts = [
   {
@@ -25,7 +25,7 @@ const blogPosts = [
   },
   {
     slug: "/blog/best-heavy-machinery-movers-bangalore",
-    image: BlogInnerBanner,
+    image: BlogCard3,
     imageAlt:
       "Heavy machinery transport truck hauling equipment - Machinery Movers Bangalore",
     title: "Best Heavy Machinery Movers in Bangalore for Industrial Relocation",
