@@ -29,6 +29,7 @@ const Blogs = lazy(() => import("./components/Blogs"));
 const Blog1 = lazy(() => import("./components/Blog/Blog1"));
 const Blog2 = lazy(() => import("./components/Blog/Blog2"));
 const Blog3 = lazy(() => import("./components/Blog/Blog3"));
+const Blog4 = lazy(() => import("./components/Blog/Blog4"));
 
 function AppContent() {
   const location = useLocation();
@@ -104,6 +105,15 @@ function AppContent() {
               path="blog/best-heavy-machinery-movers-bangalore"
               element={<Blog3 />}
             />
+            <Route
+              path="blog/industrial-machinery-shifting-bangalore-guide"
+              element={<Blog4 />}
+            />
+            <Route
+              path="industrial-machinery-shifting-bangalore-guide"
+              element={<Blog4 />}
+            />
+            <Route path="blog/4" element={<Blog4 />} />
             <Route path="blog/3" element={<Blog3 />} />
             <Route path="*" element={<NotFound />} />
           </Route>

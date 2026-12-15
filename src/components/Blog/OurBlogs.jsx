@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import BlogCard1 from "../../assets/Blog/Blog Card 1.jpg";
 import BlogCard2 from "../../assets/Blog/Blog2.jpeg";
 import BlogCard3 from "../../assets/Blog/Blog Card 3.jpg";
+import BlogCard4 from "../../assets/Blog/Blog Inner Banner.jpg";
 
 const blogPosts = [
   {
@@ -31,6 +32,17 @@ const blogPosts = [
     title: "Best Heavy Machinery Movers in Bangalore for Industrial Relocation",
     description:
       "Looking for heavy machinery movers in Bangalore? Learn how to select reliable industrial machinery relocation services and why local experience matters.",
+    readTime: "4 MIN READ",
+  },
+  {
+    slug: "/blog/industrial-machinery-shifting-bangalore-guide",
+    image: BlogCard4,
+    imageAlt:
+      "Heavy machinery transport truck hauling excavator - Machinery Movers Bangalore",
+    title:
+      "Industrial Machinery Shifting Services in Bangalore: Everything Businesses Need to Know",
+    description:
+      "A complete guide to industrial machinery shifting services in Bangalore, covering assessment, dismantling, lifting, loading, unloading, transportation, and installation.",
     readTime: "4 MIN READ",
   },
 ];
