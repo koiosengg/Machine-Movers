@@ -3,7 +3,9 @@ import { Link } from "react-router-dom";
 import BlogCard1 from "../../assets/Blog/Blog Card 1.jpg";
 import BlogCard2 from "../../assets/Blog/Blog2.jpeg";
 import BlogCard3 from "../../assets/Blog/Blog Card 3.jpg";
-import BlogCard4 from "../../assets/Blog/Blog Inner Banner.jpg";
+import BlogCard4 from "../../assets/Blog/Blog Card 4.jpg";
+import BlogCard5 from "../../assets/Blog/Blog Card 5.jpg";
+import BlogCard6 from "../../assets/Blog/Blog Card 6.jpg";
 
 const blogPosts = [
   {
@@ -44,6 +46,28 @@ const blogPosts = [
     description:
       "A complete guide to industrial machinery shifting services in Bangalore, covering assessment, dismantling, lifting, loading, unloading, transportation, and installation.",
     readTime: "4 MIN READ",
+  },
+  {
+    slug: "/blog/reliable-heavy-equipment-moving-services-bangalore",
+    image: BlogCard5,
+    imageAlt:
+      "Mobile crane loading heavy industrial machinery onto flatbed truck - Machinery Movers",
+    title:
+      "How to Find Reliable Heavy Equipment Moving Services in Bangalore",
+    description:
+      "Learn what to evaluate before appointing a heavy equipment moving service in Bangalore, from lifting equipment and dismantling to floor handling and project coordination.",
+    readTime: "4 MIN READ",
+  },
+  {
+    slug: "/blog/industrial-machinery-shifting-cost-bangalore",
+    image: BlogCard6,
+    imageAlt:
+      "Machinery Movers cranes positioning heavy industrial equipment inside factory - Bangalore",
+    title:
+      "Cost of Industrial Machinery Shifting in Bangalore: Factors You Should Know",
+    description:
+      "Understand what determines the cost of industrial machinery shifting in Bangalore, how to prepare accurate equipment details, and how to compare service quotations.",
+    readTime: "5 MIN READ",
   },
 ];
 
