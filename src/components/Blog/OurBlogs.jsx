@@ -6,6 +6,9 @@ import BlogCard3 from "../../assets/Blog/Blog Card 3.jpg";
 import BlogCard4 from "../../assets/Blog/Blog Card 4.jpg";
 import BlogCard5 from "../../assets/Blog/Blog Card 5.jpg";
 import BlogCard6 from "../../assets/Blog/Blog Card 6.jpg";
+import BlogCard7 from "../../assets/Blog/Blog Card 7.jpg";
+import BlogCard8 from "../../assets/Blog/Blog Card 8.jpg";
+import BlogCard9 from "../../assets/Blog/Blog Card 9.jpg";
 
 const blogPosts = [
   {
@@ -67,6 +70,36 @@ const blogPosts = [
       "Cost of Industrial Machinery Shifting in Bangalore: Factors You Should Know",
     description:
       "Understand what determines the cost of industrial machinery shifting in Bangalore, how to prepare accurate equipment details, and how to compare service quotations.",
+    readTime: "5 MIN READ",
+  },
+  {
+    slug: "/blog/machinery-shifting-services-bangalore",
+    image: BlogCard7,
+    imageAlt:
+      "Mobile crane and rigging crew lifting a wrapped industrial machine for shifting services in Bangalore - Machinery Movers",
+    title: "Professional Machinery Shifting Services in Bangalore",
+    description:
+      "Looking for machinery shifting services in Bangalore? Get professional industrial machinery lifting, packing, loading, transportation and installation support.",
+    readTime: "3 MIN READ",
+  },
+  {
+    slug: "/blog/industrial-machinery-dismantling-bangalore",
+    image: BlogCard8,
+    imageAlt:
+      "Industrial machinery dismantling team removing a heavy equipment component with a hoist in Bangalore - Machinery Movers",
+    title: "Professional Industrial Machinery Dismantling in Bangalore",
+    description:
+      "Get professional industrial machinery dismantling in Bangalore. Reliable support for machine removal, disassembly, relocation and industrial equipment handling.",
+    readTime: "3 MIN READ",
+  },
+  {
+    slug: "/factory-machinery-shifting-services-bangalore",
+    image: BlogCard9,
+    imageAlt:
+      "Factory machinery shifting team relocating industrial equipment inside a manufacturing facility - Machinery Movers Bangalore",
+    title: "Professional Factory Machinery Shifting Services in Bangalore",
+    description:
+      "Professional factory machinery shifting services in Bangalore for dismantling, lifting, internal movement, loading, transportation, unloading and installation.",
     readTime: "5 MIN READ",
   },
 ];
