@@ -32,6 +32,9 @@ const Blog3 = lazy(() => import("./components/Blog/Blog3"));
 const Blog4 = lazy(() => import("./components/Blog/Blog4"));
 const Blog5 = lazy(() => import("./components/Blog/Blog5"));
 const Blog6 = lazy(() => import("./components/Blog/Blog6"));
+const Blog7 = lazy(() => import("./components/Blog/Blog7"));
+const Blog8 = lazy(() => import("./components/Blog/Blog8"));
+const Blog9 = lazy(() => import("./components/Blog/Blog9"));
 
 function AppContent() {
   const location = useLocation();
@@ -134,6 +137,33 @@ function AppContent() {
               element={<Blog6 />}
             />
             <Route path="blog/6" element={<Blog6 />} />
+            <Route
+              path="blog/machinery-shifting-services-bangalore"
+              element={<Blog7 />}
+            />
+            <Route
+              path="machinery-shifting-services-bangalore"
+              element={<Blog7 />}
+            />
+            <Route path="blog/7" element={<Blog7 />} />
+            <Route
+              path="blog/industrial-machinery-dismantling-bangalore"
+              element={<Blog8 />}
+            />
+            <Route
+              path="industrial-machinery-dismantling-bangalore"
+              element={<Blog8 />}
+            />
+            <Route path="blog/8" element={<Blog8 />} />
+            <Route
+              path="factory-machinery-shifting-services-bangalore"
+              element={<Blog9 />}
+            />
+            <Route
+              path="blog/factory-machinery-shifting-services-bangalore"
+              element={<Blog9 />}
+            />
+            <Route path="blog/9" element={<Blog9 />} />
             <Route path="blog/3" element={<Blog3 />} />
             <Route path="*" element={<NotFound />} />
           </Route>
